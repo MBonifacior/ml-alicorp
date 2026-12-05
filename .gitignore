@@ -1,0 +1,29 @@
+# Python / caché
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Datos pesados y salidas locales (no necesarios en producción)
+BD_Logistica_Alicorp.xlsx
+*.xlsx
+predicciones_riesgo.csv
+
+# Variables de entorno y logs
+.env
+.env.*
+*.log
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
